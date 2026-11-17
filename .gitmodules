@@ -1,0 +1,3 @@
+[submodule "deepseek-app-reverse"]
+	path = deepseek-app-reverse
+	url = git@github.com:heihei0299/deepseek-web-replica.git
