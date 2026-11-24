@@ -16,6 +16,10 @@ git clone --recurse-submodules git@github.com:heihei0299/reverse.git
 git submodule update --init --recursive
 ```
 
+## 本地资产（不入库）
+
+`duokan-re/`：多看阅读 7.49.23 的逆向材料本机副本（`jadx-out/` 反编译树、`apktool-*/`、`apk/`、`tools/`、离线打包产物，约 3.0 G），由 `.gitignore` 排除，只作证据根使用，不是 submodule。引用它的报告在 `weread-reverse/findings/duokan-xch/`。
+
 ## 新增子项目
 
 ```bash
