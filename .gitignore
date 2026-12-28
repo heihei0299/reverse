@@ -2,3 +2,6 @@
 node_modules/
 *.log
 /duokan-re/
+/t3code-analysis/
+/weread-reverse/
+/wxkb-re/
